@@ -138,7 +138,7 @@ msgid "Error updating list"
 msgstr "Błąd uzyskania identyfikatora miasta"
 
 msgid "Exit"
-msgstr "Wyjście"
+msgstr "Wyjdź"
 
 msgid "Fahrenheit"
 msgstr "Fahrenheita"
@@ -256,7 +256,7 @@ msgid "Refresh interval :"
 msgstr "Częstotliwość odświeżania"
 
 msgid "Save"
-msgstr "Ratować"
+msgstr "Zapisz"
 
 msgid "Select 'Yes' to enable add debug output to log."
 msgstr "Wybierz „Tak”, aby włączyć dodawanie danych wyjściowych debugowania do dziennika."
@@ -290,7 +290,7 @@ msgid "Settings"
 msgstr "Ustawienia"
 
 msgid "Setup"
-msgstr "Organizować coś"
+msgstr "Ustawienia"
 
 msgid "Show Weather Forecast"
 msgstr "Pokaż prognozę pogody"

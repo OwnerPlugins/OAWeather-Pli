@@ -133,7 +133,7 @@ msgid "Error updating list"
 msgstr "Erreur lors de la mise à jour de la liste"
 
 msgid "Exit"
-msgstr "Sortie"
+msgstr "Quitter"
 
 msgid "Fahrenheit"
 msgstr "Fahrenheit"
@@ -247,7 +247,7 @@ msgid "Refresh interval :"
 msgstr "Intervalle de rafraîchissement :"
 
 msgid "Save"
-msgstr "Sauvegarder"
+msgstr "Enregistrer"
 
 msgid "Select 'Yes' to enable add debug output to log."
 msgstr "Sélectionnez « Oui » pour activer l'ajout d'une sortie de débogage au journal."
@@ -281,7 +281,7 @@ msgid "Settings"
 msgstr "Paramètres"
 
 msgid "Setup"
-msgstr "Installation"
+msgstr "Configuration"
 
 msgid "Show Weather Forecast"
 msgstr "Afficher les prévisions météorologiques"
