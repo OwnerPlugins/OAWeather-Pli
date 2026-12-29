@@ -20,7 +20,7 @@
 		<eLabel backgroundColor="#00313040" font="Regular; 24" position="0,685" size="1280,30" text="Press Key Green or Menu for Setup" transparent="1" halign="center" valign="center" zPosition="2" foregroundColor="#0000ff00"/>
 		 -->
 		<widget name="description" backgroundColor="#00313040" font="Regular; 24" position="0,685" size="1280,30" transparent="1" halign="center" valign="center" zPosition="2" foregroundColor="#0000ff00"/>
-		<ePixmap pixmap="{picpath}/background.png" position="0,0" size="1280,720" zPosition="-2" transparent="1" alphatest="blend" scale="1"/>
+		<ePixmap pixmap="{picpath}/background_hd.png" position="0,0" size="1280,720" zPosition="-2" transparent="1" alphatest="off" scale="1"/>
 		<widget source="version" render="Label" position="60,17" size="240,18" font="Regular; 14" backgroundColor="#363b38" zPosition="3" transparent="1" halign="center" valign="center"/>
 		<widget name="current" font="Regular;28" position="60,15" size="240,45" backgroundColor="#363b38" zPosition="3" transparent="1" halign="center" valign="center"/>
 		<widget name="update" font="Regular; 22" position="95,60" size="100,30" backgroundColor="#363b38" zPosition="3" transparent="1" halign="center" valign="top"/>
@@ -221,7 +221,7 @@
 	</screen>
 	<screen name="OAWeatherDetailFrame" position="center,154" size="352,372" zPosition="2" resolution="1280,720" title="Weather Detailframe" flags="wfNoBorder">
 		<eLabel position="0,0" size="352,372" backgroundColor="grey" zPosition="-2"/>
-		<ePixmap pixmap="{picpath}/background_detail.png" position="1,1" size="350,370" zPosition="-1" transparent="1" alphatest="blend" scale="1"/>
+		<ePixmap pixmap="{picpath}/background_frame_hd.png" position="1,1" size="350,370" zPosition="-1" transparent="1" alphatest="off" scale="1"/>
 		<widget name="icon" position="20,10" size="64,64" alphatest="blend" scaleFlags="scale" zPosition="1"/>
 		<widget source="time" render="Label" position="100,24" size="140,42" font="Regular;30" foregroundColor="#ffffff" backgroundColor="#16000000" transparent="1" zPosition="1" halign="left" valign="center"/>
 		<ePixmap pixmap="{picpath}/temp.png" position="20,80" size="32,32" zPosition="3" transparent="1" alphatest="blend" scale="1"/>
@@ -248,7 +248,7 @@
 		<widget source="longdesc" render="Label" position="20,310" size="330,60" font="Regular;24" foregroundColor="#ffffff" backgroundColor="#16000000" transparent="1" zPosition="1" halign="left" valign="center" noWrap="0"/>
 	</screen>
 	<screen name="OAWeatherDetailview" position="0,0" size="1280,720" resolution="1280,720" title="Weather Detailview" flags="wfNoBorder">
-		<ePixmap pixmap="{picpath}/background_detail.png" position="0,0" size="1280,720" zPosition="-2" transparent="1" alphatest="blend" scale="1"/>
+		<ePixmap pixmap="{picpath}/background_detail_hd.png" position="0,0" size="1280,720" zPosition="-2" transparent="1" alphatest="off" scale="1"/>
 		<widget source="version" render="Label" position="60,17" size="240,18" font="Regular; 14" backgroundColor="#363b38" zPosition="3" transparent="1" halign="center" valign="center"/>
 		<widget name="currdatetime" font="Regular;26" position="60,30" size="240,34" backgroundColor="#363b38" zPosition="3" transparent="1" halign="center" valign="center"/>
 		<ePixmap pixmap="{picpath}/update.png" position="1046,82" size="24,24" zPosition="3" transparent="1" alphatest="blend" scale="1"/>
