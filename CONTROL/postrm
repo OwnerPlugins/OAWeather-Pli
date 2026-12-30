@@ -1,11 +1,17 @@
 #!/bin/sh
+# An update removes the old package too: the folder then holds the new files
+case "$1" in
+    upgrade|failed-upgrade|abort-*|disappear) exit 0 ;;
+esac
 
-echo "                                  "
-echo "       is now being removed...    "
-echo "                                  "
+EXTDIR="/usr/lib/enigma2/python/Plugins/Extensions/OAWeather"
+
+# Only files made while running (__pycache__) are left here
+if [ -d "$EXTDIR" ]; then
+    rm -rf "$EXTDIR"
+fi
+
 echo ""
-echo ""
-echo ""
-echo " removed! You should restart GUI now!"
+echo " OAWeather removed! You should restart GUI now!"
 echo ""
 exit 0
